@@ -1,0 +1,10 @@
+# Easy Level 1: Simple linear path
+nb_drones: 1
+
+start_hub:                  start -5 -1  [color=green]
+hub: test 2 -2 [color=crimson    max_drones=1]
+#end_hub: goal 0 0 [color=red max_drones=0 zone=blocked]
+end_hub: goal 0 0 [color=red max_drones=1 zone=normal]
+
+connection:     start-test
+connection:	                         test-goal [max_link_capacity=1] 
